@@ -1,0 +1,14 @@
+{
+  "name": "web-content-extractor-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Extract structured JSON from any webpage - articles, products, recipes, job postings. The intelligence layer for AI agents.",
+  "main": "src/main.js",
+  "dependencies": {
+    "apify": "^3.1.0",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "scripts": {
+    "start": "node src/main.js"
+  }
+}
