@@ -291,7 +291,7 @@ A: 1-3 seconds for a single URL. Batch processes 25 URLs in parallel.
 A: It extracts whatever is publicly visible in the HTML. Paywalled content behind JavaScript auth won't be extracted.
 
 **Q: What about JavaScript-rendered pages (SPAs)?**
-A: Current version uses server-side HTML. For JS-heavy pages, pair with our [Screenshot & PDF API](https://apify.com/george.the.developer/screenshot-pdf-api).
+A: Current version uses server-side HTML. For JS-heavy pages, pair with our [Screenshot & PDF API](https://apify.com/george.the.developer/screenshot-pdf-api?fpr=bbquoh).
 
 **Q: Is there a rate limit?**
 A: No hard rate limit. Apify Standby handles concurrent requests automatically.
@@ -303,10 +303,10 @@ A: Any language. The extractor works with HTML structure, not language-specific 
 
 ## Related Actors
 
-- [WebSight API](https://apify.com/george.the.developer/websight-api) — Technical website analysis (SEO, tech stack, AI score)
-- [Screenshot & PDF API](https://apify.com/george.the.developer/screenshot-pdf-api) — Pixel-perfect webpage captures
-- [Website Contact Scraper](https://apify.com/george.the.developer/website-contact-scraper) — Extract emails, phones, social links
+- [WebSight API](https://apify.com/george.the.developer/websight-api?fpr=bbquoh) — Technical website analysis (SEO, tech stack, AI score)
+- [Screenshot & PDF API](https://apify.com/george.the.developer/screenshot-pdf-api?fpr=bbquoh) — Pixel-perfect webpage captures
+- [Website Contact Scraper](https://apify.com/george.the.developer/website-contact-scraper?fpr=bbquoh) — Extract emails, phones, social links
 
 ---
 
-*Built by [George Kioko](https://apify.com/george.the.developer) | 6,196+ data extraction jobs completed | 35+ production APIs*
+*Built by [George Kioko](https://apify.com/george.the.developer?fpr=bbquoh) | 6,196+ data extraction jobs completed | 35+ production APIs*
